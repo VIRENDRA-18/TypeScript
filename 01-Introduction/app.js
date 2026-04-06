@@ -1,0 +1,10 @@
+"use strict";
+let Message = 'Hello TypeScript';
+console.log(Message);
+const Age = 23;
+console.log(Age);
+let College = 'JIET, Jodhpur';
+console.log(College);
+const isLoggin = true;
+console.log(isLoggin);
+let isLoggedIn = true;
